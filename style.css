@@ -6,3 +6,53 @@
     -Nem használunk általános stílusokat (pl. p, background color, stb)
  */
 
+<<<<<<< HEAD
+=======
+ 
+/* Ádám css */
+#h1{
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+}
+
+#h2{
+    font-family: 'Press Start 2P', cursive;
+    text-transform: uppercase;
+}
+
+#body{
+    background-color: darkorchid;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: white;
+    margin: 0px;
+}
+
+.cim{
+    background-color: rgb(99, 20, 173);
+    border-bottom: 5px solid black;
+    padding: 5px;
+}
+
+.alcim{
+    text-align: center;
+}
+
+.kiscim{
+    margin-top: 60px;
+    margin-left: 15px;
+}
+
+.floatR{
+    float: right;
+}
+
+.floatL{
+    float: left;
+}
+.
+/* Zoli css */
+
+
+/* Zsombi css */
+>>>>>>> 2998d332fc6ae7a8732cda0d4681fd2b03da2081
