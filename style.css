@@ -5,3 +5,67 @@
     -Értelmes nevek
     -Nem használunk általános stílusokat (pl. p, background color, stb)
  */
+<<<<<<< HEAD
+=======
+
+ 
+/* Ádám css */
+#h1{
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+}
+
+#h2{
+    font-family: 'Press Start 2P', cursive;
+    text-transform: uppercase;
+}
+
+#body{
+    background-color: darkorchid;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: white;
+    margin: 0px;
+}
+
+.cim{
+    background-color: rgb(99, 20, 173);
+    border-bottom: 5px solid black;
+    padding: 5px;
+}
+
+.alcim{
+    text-align: center;
+}
+
+.kiscim{
+    margin-top: 60px;
+    margin-left: 15px;
+}
+
+.floatR{
+    float: right;
+}
+
+.floatL{
+    float: left;
+}
+.
+/* Zoli css */
+
+
+/* Zsombi css */
+.címek {
+    background-image: url(kepek/);
+}
+.Fallout-elsőmenedekek {
+    background-color: gray;
+    color: aliceblue;
+    text-align: justify;
+}
+.lejjebbre {
+    margin-left: 1200px;
+    margin-bottom: 20px;
+    margin-right: 50px;
+    text-align: justify;
+}
