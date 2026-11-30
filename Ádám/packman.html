@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pack-Man</title>
+    <link rel="shortcut icon" href="kepek/packmanikon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body id="body">
+    <div class="cim">
+        <img width="90px"  style="margin: 15px;" class="floatR" src="kepek/packman.png" alt="">
+        <img width="90px" style="margin: 15px;" class="floatL" src="kepek/packman.png" alt="">
+        <h1 id="h1">
+            Pac-Man
+        </h1>
+        <h2 id="h2" class="alcim">
+            bővített kiadás
+        </h2>
+    </div>
+    <h2 id="h2" class="kiscim">
+        Bevezetés és a játék születésének körülményei
+    </h2>
+
+A Pac-Man (eredeti japán nevén *Puck-Man*) nem csupán egy egyszerű árkád videójáték, hanem a huszadik század egyik legmeghatározóbb kulturális ikonja, amely alapjaiban változtatta meg a szórakoztatóipart. A játékot a japán Namco vállalat fejlesztette ki, és 1980. május 22-én mutatták be először Japánban (egy tokiói moziban tartott fókuszcsoportos teszten), majd hivatalosan júliusban került a játéktermekbe, végül ugyanazon év októberében az amerikai Midway Manufacturing adta ki Észak-Amerikában.
+
+A projekt vezető tervezője Toru Iwatani volt, aki egy olyan játékot akart létrehozni, amely szakít az akkori korszak domináns trendjével. Az 1970-es évek végén a játéktermeket szinte kizárólag az űrhajós lövöldözős játékok (például a *Space Invaders* és az *Asteroids*) uralták, amelyek sötét hátterükkel, feszült atmoszférájukkal és agresszív játékmenetükkel elsősorban a fiatal férfiakat vonzották, miközben a játéktermek gyakran sötét, füstös, rossz hírű helyek voltak. Iwatani célja az volt, hogy a játéktermeket olyan barátságos hellyé tegye, ahová a nők, a családok és a randevúzó párok is szívesen ellátogatnak, ezért egy aranyos, erőszakmentes, az evés köré épülő koncepciót dolgozott ki.
+
+A főszereplő ikonikus formájának megszületéséről több legenda is kering, de maga Iwatani megerősítette, hogy az alapötlet egy ebédidőben elfogyasztott pizzából származik: amikor kivett egy szeletet az egész pizzából, a megmaradt forma azonnal megihlette. Emellett a karakter formáját a japán „kucsi” (száj) írásjel lekerekített változata is inspirálta. A fejlesztőcsapat mindössze kilenc főből állt, és a munkálatok több mint egy évig tartottak. Az eredeti japán név, a *Puck-Man* a japán „paku-paku” hangutánzó szóból ered, amely az evés közbeni szájnyitogatás és -csukogatás hangját utánozza. Amikor a játékot az Egyesült Államokba exportálták, a Midway vezetői attól tartottak, hogy a vandálok könnyedén átfesthetik vagy lekaparhatják a játékautomatákon lévő „P” betűt „F”-re, így a nevet hivatalosan *Pac-Man*-re módosították.
+
+---
+
+### Technikai háttér, hardver és hangdizájn
+
+A Pac-Man nemcsak játékmenetében, hanem technikai megvalósításában is mérföldkő volt. Az eredeti árkádgép egy egyedi, Namco által tervezett alaplapra épült, amelynek lelke egy **Zilog Z80** típusú mikroprocesszor volt, amely 3,072 MHz-es órajelen működött. A rendszer mindössze 16 kilobájt ROM-mal (csak olvasható memória a programkódnak) és kevesebb mint 2 kilobájt RAM-mal (munkamemória) rendelkezett. A képernyő felbontása 224×288 pixel volt (függőlegesen elforgatott monitoron), és egyszerre maximum 16 színt volt képes megjeleníteni a 32 színből álló palettáról.
+
+A játék vizuális megjelenése mellett a hanghatások is azonnal felismerhetővé váltak. A zenét és a hangeffekteket Tosio Kai szerezte, aki egy egyedi, háromcsatornás hullámtáblás hanggenerátor chip segítségével hozta létre a ma már mindenki által ismert dallamokat:
+
+* **A nyitódallam:** A játék indításakor felcsendülő vidám, pattogó dallam azonnal jelezte a játékosnak, hogy egy barátságos, játékos világba lépett.
+* **A „Waka-Waka” hangeffekt:** A pöttyök evése közben hallható jellegzetes hangot Iwatani saját bevallása szerint azért tervezték ilyenre, mert egy olyan hangot akartak, amelyet a játékos akár órákon át hallgathat anélkül, hogy idegesítővé vagy fárasztóvá válna.
+* **Szirénahangok:** A háttérben folyamatosan szóló, egyre magasabb frekvenciára váltó szirénahang dinamikusan jelzi, ahogy a pályán fogynak a pöttyök, ezzel tudat alatt is növelve a feszültséget a játékosban.
+* **Halálhang:** Amikor egy szellem elkapja Pac-Mant, a karakter egy jellegzetes, lefelé csúszó hang kíséretében kifordul önmagából és eltűnik.
+
+---
+
+### A játékmenet mechanikája, ciklusai és szabályrendszere
+
+A Pac-Man játékmenete látszólag rendkívül egyszerű, valójában azonban egy mélyen átgondolt, matematikai pontossággal megtervezett algoritmusrendszerre épül. A játékos egy kék falakkal határolt, szimmetrikus labirintusban irányítja a sárga, kör alakú főhőst. A pálya teljes területét apró sárga pöttyök, úgynevezett „Pac-Dot”-ok borítják, amelyekből pályánként pontosan 240 darab található (egyenként 10 pontot érnek). A szint teljesítéséhez a játékosnak az összes ilyen pöttyöt és a 4 erőgömböt el kell fogyasztania miközben elkerüli a labirintusban cirkáló négy színes szellemet.
+
+A játék során a szellemek nem folyamatosan üldözik a játékost, hanem egy előre meghatározott, hullámzó időzítés szerint váltogatnak két alapvető állapot között:
+
+1. **Szétszóródás (Scatter mód):** A szellemek felhagynak Pac-Man üldözésével, és mindegyikük elindul a pálya egy-egy előre kijelölt sarka felé, ahol körözni kezdenek. Ez ad egy kis lélegzetvételnyi időt a játékosnak a labirintus megtisztítására.
+2. **Üldözés (Chase mód):** A szellemek aktívan vadászni kezdenek a játékosra a saját egyedi célpont-kijelölő algoritmusuk alapján. Egyetlen pályán belül a játék összesen hétszer vált a Szétszóródás és az Üldözés között, majd a pálya végén véglegesen Üldözés módban marad.
+3. **Rémült (Frightened mód):** Amikor Pac-Man megeszik egyet a labirintus négy sarkában található nagy villogó gömbök (Power Pellet, egyenként 50 pont) közül, a szellemek sötétkék színűre váltanak, irányt változtatnak, mozgásuk jelentősen lelassul, és véletlenszerűen kezdenek bolyongani. Ebben a sebezhető állapotban Pac-Man képes felfalni őket extra pontokért (200, 400, 800, majd 1600 pontért). Ahogy a játék halad előre a magasabb szintekre, a kék fázis időtartama egyre rövidül, míg a 19. szinttől kezdve a szellemek már egyáltalán nem válnak kékre és nem ehetők meg, csupán azonnal irányt váltanak az erőgömb elfogyasztásakor.
+
+A pálya két oldalán, középtájt található egy-egy alagút (Warp Tunnel), amelyen keresztül Pac-Man a képernyő egyik széléről azonnal a másikra juthat. Ez kulcsfontosságú taktikai elem, mivel a szellemek közel felére lassulnak, amikor áthaladnak ezeken az alagutakon, míg Pac-Man teljes sebességgel haladhat át rajtuk. Emellett egy rejtett mechanika is segíti a játékost: minden egyes pötty elfogyasztásakor Pac-Man egyetlen képkockányi időre (1/60-ad másodpercre) megáll, így az üres folyosókon valamivel gyorsabban halad, mint ott, ahol még pöttyöket eszik, kanyarokban pedig a játékos előre beviheti az irányváltást („cornering”), amivel értékes ezredmásodperceket nyerhet a szellemekkel szemben.
+
+---
+
+### A szellemek mesterséges intelligenciája és viselkedési mintái
+
+A Pac-Man egyik legnagyobb technikai bravúrja a négy szellem eltérő személyisége és mesterséges intelligenciája. Toru Iwatani nem akarta, hogy a szellemek véletlenszerűen mozogjanak, mert az kiszámíthatatlanná és frusztrálóvá tette volna a játékot, de azt sem akarta, hogy mind a négyen ugyanazt az útvonalat kövessék, mert akkor egyszerűen egyetlen libasorban üldözték volna a játékost. Ezért minden egyes szellem egyedi célpont-kijelölő algoritmust kapott, amelyet minden elágazásnál újra kiszámolnak.
+
+| Eredeti Japán Név | Nemzetközi Név | Becenév | Szín | Célpont-kijelölő algoritmus és viselkedési stratégia |
+| --- | --- | --- | --- | --- |
+| **Oikake** (Üldöző) | Shadow | **Blinky** | Piros | Közvetlenül Pac-Man aktuális pozícióját veszi célba. Ő a legagresszívebb szellem, és ahogy fogy a pályán lévő pöttyök száma, két lépcsőben felgyorsul (ezt a jelenséget hívják „Cruise Elroy” módnak), és még a Szétszóródás fázisban is tovább üldözi a játékost. |
+| **Machibuse** (Lesben álló) | Speedy | **Pinky** | Rózsaszín | Nem magát Pac-Mant, hanem a karakter előtti negyedik mezőt célozza meg. Célja, hogy elvágja a játékos menekülési útvonalát és csapdába ejtse őt Blinky segítségével. (Egy eredeti programozási hiba miatt, ha Pac-Man felfelé néz, Pinky a Pac-Man feletti negyedik és attól balra lévő negyedik mezőt veszi célba.) |
+| **Kimagure** (Szeszélyes) | Bashful | **Inky** | Ciánkék | A legbonyolultabb algoritmussal rendelkezik: vesz egy pontot Pac-Man előtt két mezővel, majd húz egy vektort Blinky aktuális pozíciójából erre a pontra, és megduplázza annak hosszát. Emiatt teljesen kiszámíthatatlanul váltogat a támadás és a visszavonulás között. |
+| **Otoboke** (Tettető/Tétova) | Pokey | **Clyde** | Narancssárga | Ha 8 mezőnél távolabb van Pac-Mantől, pontosan úgy üldözi, mint Blinky. Amint azonban 8 mezőn belülre ér, megijed, és azonnal visszavonul a pálya bal alsó sarkába (a saját Szétszóródási zónájába). |
+
+---
+
+### Pontrendszer, pályák és a hírhedt 256. szint hibája
+
+A játék során elért pontszámok határozzák meg a játékos rangját és a megszerezhető extra életeket (alapbeállítás szerint 10 000 pont elérésekor jár egyetlen plusz élet a játék során). Minden pályán kétszer megjelenik egy-egy bónusztárgy közvetlenül a Szellemház alatt (először 70, másodszor pedig 170 pötty elfogyasztása után), amely körülbelül 9-10 másodpercig érhető el:
+
+* **1. szint:** Cseresznye – 100 pont
+* **2. szint:** Eper – 300 pont
+* **3. és 4. szint:** Narancs – 500 pont
+* **5. és 6. szint:** Alma – 700 pont
+* **7. és 8. szint:** Sárgadinnye – 1000 pont
+* **9. és 10. szint:** Galaxian zászlóshajó (utalás a Namco 1979-es űrhajós játékára) – 2000 pont
+* **11. és 12. szint:** Harang – 3000 pont
+* **13. szinttől kezdve (egészen a 256. szintig):** Kulcs – 5000 pont
+
+A játék pályái között apró, humoros animációs átvezető jelenetek (intermission) is láthatók a 2., az 5., a 9., a 13. és a 17. pálya után, amelyekben Blinky üldözi Pac-Mant, miközben valamilyen komikus baleset éri a szellemet (például elszakad a lepedője egy szögtől, vagy egy óriási Pac-Man kergeti vissza).
+
+Bár a játékot úgy tervezték, hogy végtelen számú szinten keresztül játszható legyen, az eredeti 8-bites hardver memóriakorlátai miatt a 256. pályán egy híres programozási hiba, az úgynevezett **„Split-Screen Bug” (Osztott képernyős hiba)** lép fel. Ennek oka, hogy a pályák számlálója egyetlen bájton (8 biten) tárolódik, amely maximum 255-ig képes számolni. Amikor a játékos teljesíti a 255. szintet, a számláló túlcsordul és nullára áll vissza. A játék rutinja, amely a képernyő aljára kirajzolja a szintet jelző gyümölcsöket, megpróbál 256 darab szimbólumot megjeleníteni, ami miatt felülírja a videómemória egy részét. Ennek eredményeként a képernyő jobb oldala egy teljesen összekuszált, karakterekből, betűkből és színes tömbökből álló katyvasszá válik, amelyben nem található elegendő pötty a szint befejezéséhez, így a 256. pálya technikailag legyőzhetetlen, és ez jelenti a játék abszolút végét.
+
+---
+
+### A Pac-Man univerzum bővülése és legfontosabb folytatások
+
+A hatalmas siker hatására a Pac-Man az évtizedek során egy egész franchise-zá nőtte ki magát, amely több mint 30 hivatalos folytatást és mellékágat szült különböző műfajokban:
+
+| Megjelenés éve | Játék címe | Fejlesztő / Kiadó | Jelentősége és újdonságai |
+| --- | --- | --- | --- |
+| **1982** | **Ms. Pac-Man** | GCC / Midway | Eredetileg egy rajongói módosításnak (*Crazy Otto*) indult, de a Midway felvásárolta. Női főszereplőt, négy különböző labirintust, mozgó bónuszgyümölcsöket és kiszámíthatatlanabb szellem-MI-t hozott. |
+| **1982** | **Super Pac-Man** | Namco | A pöttyök helyett kulcsokat kell gyűjteni az ajtók kinyitásához, és a „Super Pellet” megevése után Pac-Man óriásira nő, aki áttörhet a zárt kapukon is. |
+| **1983** | **Jr. Pac-Man** | GCC / Midway | Hatalmas, vízszintesen görgethető pályákat vezetett be, ahol a bónusztárgyak elpusztítják az útjukba kerülő erőgömböket. |
+| **1984** | **Pac-Land** | Namco | Az egyik legelső oldalnézetes platformjáték, amely a népszerű rajzfilmsorozaton alapult, és közvetlenül inspirálta a *Super Mario Bros.* fejlesztését is. |
+| **1987** | **Pac-Mania** | Namco | Izometrikus, ál-3D-s nézetet használó játék, amelyben Pac-Man már képes átugrani a szellemek felett. |
+| **2007** | **Pac-Man Championship Edition** | Namco Bandai | Maga Toru Iwatani tért vissza a tervezéshez: neonfényes látványvilágot, dinamikusan változó félpályákat és időre menő, pörgős árkád játékmenetet alkotott. |
+| **2015** | **Pac-Man 256** | Hipster Whale | A hírhedt 256. pálya hibájából inspirált végtelenített mobiljáték, amelyben a képernyő aljáról folyamatosan felfelé kúszó digitális „glitch” elől kell menekülni. |
+
+---
+
+### Kulturális hatás, rekordok és örökség
+
+A Pac-Man megjelenése után szinte azonnal globális őrületet, úgynevezett „Pac-Man-lázat” indított el. Az Egyesült Államokban az első évben több mint 100 000 játékautomatát értékesítettek, és az 1990-es évekig több mint 293 000 gépet adtak el világszerte, amivel a Guinness Rekordok Könyvébe is bekerült mint a világ legsikeresebb érmével működő árkádjátéka.
+
+* **Média, zene és popkultúra:** 1982-ben az ABC televíziós csatorna saját animációs sorozatot indított a karakter főszereplésével, amely két évadot élt meg. Ugyanebben az évben Buckner & Garcia kiadta a *Pac-Man Fever* című kislemezt, amely bekerült az amerikai Billboard Hot 100 slágerlista 9. helyére, és több millió példányban kelt el. Emellett Pac-Man feltűnt több hollywoodi mozifilmben is, például a *Rontó Ralph* (Wreck-It Ralph) és a *Pixel* (Pixels) című alkotásokban.
+* **Tökéletes játék (Perfect Game):** A játék abszolút maximális pontszáma **3 333 360 pont**. Ezt úgy lehet elérni, hogy a játékos az első 255 pályán minden egyes pöttyöt, minden erőgömböt, minden egyes szellemet (az összes kék fázisban mind a négyet), valamint minden egyes megjelenő bónuszgyümölcsöt megeszik anélkül, hogy egyetlen életet is elveszítene, majd a 256. pályán is begyűjti az elérhető 9 pöttyöt. Ezt a teljesítményt a világon először az amerikai Billy Mitchell vitte véghez 1999. július 3-án, közel hat órányi folyamatos játék után. Azóta világszerte kevesebb mint egy tucat játékosnak sikerült hibátlanul teljesítenie ezt a rekordot, a leggyorsabb időrekordot pedig David Race tartja, aki 3 óra 28 perc alatt érte el a maximális pontszámot.
+* **A 30. évfordulós Google Doodle:** 2010. május 21-én, a játék 30. évfordulója alkalmából a Google a keresőmotorja logóját egy teljesen játszható, eredeti hangokkal és mechanikával működő Pac-Man pályára cserélte. A játékot világszerte több százmillió ember próbálta ki, a becslések szerint globálisan közel 4,82 millió munkaórát töltve vele, ami több mint 120 millió dolláros kiesést jelentett a munkahelyi produktivitásban.
+* **Művészeti és tudományos elismerés:** 2012-ben az eredeti Pac-Man játékprogram bekerült a New York-i Modern Művészetek Múzeumának (MoMA) állandó dizájngyűjteményébe, elismerve ezzel, hogy az interaktív szoftvertervezés a modern művészet szerves része. A játék mesterséges intelligenciája és a szellemek viselkedése a mai napig kötelező tananyag az egyetemi játékfejlesztő és programozói kurzusokon, mint a legegyszerűbb eszközökkel megvalósított összetett algoritmikus viselkedés iskolapéldája.
+</body>
+</html>
