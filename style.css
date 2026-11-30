@@ -5,6 +5,8 @@
     -Értelmes nevek
     -Nem használunk általános stílusokat (pl. p, background color, stb)
  */
+<<<<<<< HEAD
+=======
 
 <<<<<<< HEAD
 =======
@@ -55,4 +57,21 @@
 
 
 /* Zsombi css */
+<<<<<<< HEAD
 >>>>>>> 2998d332fc6ae7a8732cda0d4681fd2b03da2081
+=======
+.címek {
+    background-image: url(kepek/);
+}
+.Fallout-elsőmenedekek {
+    background-color: gray;
+    color: aliceblue;
+    text-align: justify;
+}
+.lejjebbre {
+    margin-left: 1200px;
+    margin-bottom: 20px;
+    margin-right: 50px;
+    text-align: justify;
+}
+>>>>>>> 43b97b012d561776047cce3f90948e2d1c78c9a1
