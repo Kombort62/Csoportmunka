@@ -5,11 +5,6 @@
     -Értelmes nevek
     -Nem használunk általános stílusokat (pl. p, background color, stb)
  */
-<<<<<<< HEAD
-=======
-
-<<<<<<< HEAD
-=======
  
 /* Ádám css */
 #h1{
@@ -20,6 +15,16 @@
 #h2{
     font-family: 'Press Start 2P', cursive;
     text-transform: uppercase;
+}
+
+#h3{
+    font-family: 'Press Start 2P', cursive;
+    text-transform: uppercase; 
+    text-align: center;
+}
+
+hr{
+    border: 3px solid white;
 }
 
 #body{
@@ -42,7 +47,9 @@
 
 .kiscim{
     margin-top: 60px;
-    margin-left: 15px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+    text-align: center;
 }
 
 .floatR{
@@ -52,14 +59,48 @@
 .floatL{
     float: left;
 }
-.
+
+.padding{
+    padding: 15px;
+}
+
+.margo{
+    margin: 15px;
+    padding: 15px;
+    text-align: justify;
+}
+
+.imgcenter{
+    display: block;
+    margin: 0 auto;
+}
+
+.puckman{
+    max-width: 800px;
+    margin: 0px;
+    margin-bottom: 15px;
+    margin-right: 15px;
+    background-color: darkorchid;
+    border: 5px solid black;
+}
+
+.iwatani{
+    min-width: 500px;
+    min-height: 600px;
+    background-color: rgb(99, 20, 173);
+    border: 5px solid black;
+}
+
+.iwatanihs{
+    width: 560px;
+    margin-bottom: 40px;
+    padding-top: 19px;
+}
+
 /* Zoli css */
 
 
 /* Zsombi css */
-<<<<<<< HEAD
->>>>>>> 2998d332fc6ae7a8732cda0d4681fd2b03da2081
-=======
 .címek {
     background-image: url(kepek/);
 }
@@ -74,4 +115,3 @@
     margin-right: 50px;
     text-align: justify;
 }
->>>>>>> 43b97b012d561776047cce3f90948e2d1c78c9a1
