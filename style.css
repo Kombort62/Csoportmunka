@@ -104,14 +104,21 @@ hr{
 .címek {
     background-image: url(kepek/);
 }
-.Fallout-elsőmenedekek {
-    background-color: gray;
-    color: aliceblue;
-    text-align: justify;
+.lejjebbre-ZS {
+    float: right;
+    margin: 0 30px 20px 50px;
 }
-.lejjebbre {
-    margin-left: 1200px;
-    margin-bottom: 20px;
-    margin-right: 50px;
-    text-align: justify;
+.Elsőresz-ZS {
+    background-color: gray;
+    padding-bottom: 100%;
+}
+.alcímek-ZS {
+    background-image: url(Zsombor/kepek\ fallout/vault-tec-fejlec.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 20px;
+    font-size: 24px;
+    width: 400px;
+    color: white;
 }
