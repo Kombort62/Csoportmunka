@@ -15,12 +15,35 @@
 #h2{
     font-family: 'Press Start 2P', cursive;
     text-transform: uppercase;
+    margin-left: 15px;
 }
 
 #h3{
     font-family: 'Press Start 2P', cursive;
     text-transform: uppercase; 
     text-align: center;
+}
+
+#table{
+    border-collapse: collapse;
+    border: 5px solid black ;
+    margin: 35px;
+    margin-top: 45px;
+}
+
+#th{
+    padding: 5px;
+    text-align: center;
+    background-color: rgb(99, 20, 173);
+
+}
+
+#td{
+    padding: 7px;
+}
+
+#a{
+    cursor:grab;
 }
 
 hr{
@@ -97,7 +120,24 @@ hr{
     padding-top: 19px;
 }
 
+.thcim{
+    border: 5px solid black;
+}
+
 /* Zoli css */
+.GTA_h1 {
+    text-align: center;
+}
+
+.GTA_body {
+  
+}
+
+.GTA_h {
+    font-family: 'Press Start 2P', cursive;
+}
+
+
 
 
 /* Zsombi css */
