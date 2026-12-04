@@ -124,6 +124,30 @@ hr{
     border: 5px solid black;
 }
 
+.karakterek{
+    width: 500px;
+    height: 450px;
+    border: 5px solid black;
+    background-color: rgb(99, 20, 173);
+    margin: 35px;
+    padding: 20px;
+    text-align: justify;
+}
+
+.karakterkep{
+    padding: 20px;
+    background-color: darkorchid;
+    height: 170px;
+}
+
+.clear{
+    clear: both;
+    padding: 15px;
+}
+
+
+
+
 /* Zoli css */
 .GTA_h1 {
     text-align: center;
@@ -166,4 +190,15 @@ hr{
     font-size: 24px;
     width: 400px;
     color: white;
+    margin-bottom: 20px;
+}
+
+.Kezdetek-ZS {
+    background-color: rgb(201, 90, 90);
+    float: right;
+}
+.Kezdetek-Kep-ZS {
+    float: left;
+    padding-right: 10px;
+    width: 450px;
 }
