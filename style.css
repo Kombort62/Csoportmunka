@@ -140,9 +140,23 @@ hr{
     height: 170px;
 }
 
+.kep{
+    padding-right: 30px;
+}
+
+.kep-szoveg{
+    width: 400px;
+    padding: 26px;
+}
+
 .clear{
     clear: both;
     padding: 15px;
+}
+
+.flex{
+    display: flex; 
+    flex-direction: row;"
 }
 
 
