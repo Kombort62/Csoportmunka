@@ -99,25 +99,27 @@ hr{
 }
 
 .puckman{
-    max-width: 800px;
+    min-width: 400px;
     margin: 0px;
     margin-bottom: 15px;
     margin-right: 15px;
     background-color: darkorchid;
     border: 5px solid black;
+    border-radius: 15px;
 }
 
 .iwatani{
-    min-width: 500px;
-    min-height: 600px;
+    min-width: 900px;
     background-color: rgb(99, 20, 173);
     border: 5px solid black;
+    border-radius: 15px;
 }
 
 .iwatanihs{
-    width: 560px;
-    margin-bottom: 40px;
-    padding-top: 19px;
+    margin-top: 20px;
+    min-width: 300px;
+    margin-left: 40px;
+    margin-right: 40px;
 }
 
 .thcim{
@@ -129,6 +131,7 @@ hr{
     height: 450px;
     border: 5px solid black;
     background-color: rgb(99, 20, 173);
+    border-radius: 15px;
     margin: 35px;
     padding: 20px;
     text-align: justify;
@@ -159,6 +162,10 @@ hr{
     flex-direction: row;"
 }
 
+.flex{
+    display: flex; 
+    flex-direction: row-reverse;"
+}
 
 
 
