@@ -165,6 +165,7 @@ hr{
 /* Zoli css */
 .GTA_h1 {
     text-align: center;
+    padding-top: 80px;
 }
 
 .GTA_body {
@@ -179,6 +180,13 @@ hr{
     width: 70px;
     height: auto;
 }
+
+#GTA_kep {
+    width: 200px;
+    float: left;
+}
+
+
 
 
 
