@@ -29,13 +29,14 @@
     border: 5px solid black ;
     margin: 35px;
     margin-top: 45px;
+    display: block;
+    border-radius: 15px;
 }
 
 #th{
     padding: 5px;
     text-align: center;
     background-color: rgb(99, 20, 173);
-
 }
 
 #td{
@@ -56,6 +57,38 @@ hr{
     font-weight: bold;
     color: white;
     margin: 0px;
+}
+
+#szintek_doboz{
+    background-color: rgb(113, 34, 153);
+    border: 5px solid black;
+    border-radius: 15px;
+    min-width: 930px;
+    min-height: 350px;
+    margin: 30px;
+}
+
+#szintek{
+    background-color:rgb(99, 20, 173);
+    border: 5px solid black;
+    border-radius: 15px;
+    margin: 30px;
+    padding-top: 30px;
+    min-height: 290px;
+    min-width: 860px;
+    img{
+        height: 280px;
+        margin-right: 40px;
+    }
+    li{
+        margin-left: 350px;
+    }
+}
+
+.beljebb{
+    li{
+        margin-left: 350px;
+    }
 }
 
 .cim{
@@ -124,6 +157,11 @@ hr{
 
 .thcim{
     border: 5px solid black;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-top: 0px;
+    border-right: 0px;
+    border-left: 0px;
 }
 
 .karakterek{
